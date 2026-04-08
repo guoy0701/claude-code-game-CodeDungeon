@@ -1,0 +1,21 @@
+# Runtime game state (generated per player)
+state.json
+legacy.json
+
+# Design spec (not needed for users)
+CLAUDE.md
+
+# Backup files from install/uninstall
+settings-backup.json
+original-statusline.json
+original-spinner.json
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated images (if any)
+generated-images/

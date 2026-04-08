@@ -1,0 +1,9 @@
+[
+  { "id": "heavy_strike", "name": "重击", "level": 3, "mpCost": 5, "effect": { "type": "attack", "multiplier": 1.5 }, "desc": "1.5倍ATK伤害" },
+  { "id": "heal", "name": "治愈", "level": 5, "mpCost": 10, "effect": { "type": "heal", "value": 30 }, "desc": "回复30HP" },
+  { "id": "inspect", "name": "识破", "level": 7, "mpCost": 3, "effect": { "type": "inspect" }, "desc": "查看怪物全部属性" },
+  { "id": "fireball", "name": "火球", "level": 10, "mpCost": 15, "effect": { "type": "fire_attack", "damage": 50, "iceMultiplier": 2 }, "desc": "50固定伤害冰属性双倍" },
+  { "id": "shield", "name": "护盾", "level": 13, "mpCost": 8, "effect": { "type": "shield", "blocks": 1 }, "desc": "抵挡下一次攻击" },
+  { "id": "double_strike", "name": "二连击", "level": 16, "mpCost": 12, "effect": { "type": "attack", "hits": 2, "multiplier": 1.0 }, "desc": "连续攻击两次" },
+  { "id": "execute", "name": "终结技", "level": 20, "mpCost": 25, "effect": { "type": "execute", "hpThreshold": 0.5, "multiplier": 3 }, "desc": "半血以下三倍伤害" }
+]

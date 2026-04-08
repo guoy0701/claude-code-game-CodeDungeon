@@ -1,0 +1,26 @@
+{
+  "consumables": [
+    { "id": "red_potion", "name": "红药水", "price": 10, "effect": { "type": "heal_hp", "value": 30 }, "stackable": true, "desc": "回复30HP" },
+    { "id": "blue_potion", "name": "蓝药水", "price": 15, "effect": { "type": "heal_mp", "value": 20 }, "stackable": true, "desc": "回复20MP" },
+    { "id": "fire_bottle", "name": "火焰瓶", "price": 20, "effect": { "type": "fire_damage", "value": 40 }, "stackable": true, "desc": "40火焰伤害可破冰防" },
+    { "id": "smoke_bomb", "name": "烟雾弹", "price": 15, "effect": { "type": "guaranteed_flee" }, "stackable": true, "desc": "必定逃跑成功" },
+    { "id": "scout_scroll", "name": "侦查卷轴", "price": 12, "effect": { "type": "reveal_floor" }, "stackable": false, "desc": "揭示当前层所有房间" },
+    { "id": "teleport_stone", "name": "传送石", "price": 25, "effect": { "type": "teleport_rest" }, "stackable": false, "desc": "传送到休息点" },
+    { "id": "revive_coin", "name": "复活币", "price": 50, "effect": { "type": "revive", "hpPercent": 0.3 }, "stackable": false, "desc": "死亡时自动复活HP30%" }
+  ],
+  "weapons": [
+    { "id": "wooden_sword", "name": "木剑", "price": 15, "floors": [1, 3], "stats": { "atk": 3 }, "desc": "ATK+3" },
+    { "id": "iron_sword", "name": "铁剑", "price": 35, "floors": [3, 6], "stats": { "atk": 6 }, "desc": "ATK+6" },
+    { "id": "rune_sword", "name": "符文剑", "price": 80, "floors": [7, 10], "stats": { "atk": 10, "spellBonus": 0.1 }, "desc": "ATK+10 技能+10%" },
+    { "id": "bug_slayer", "name": "Bug终结者", "price": 150, "floors": [12, 99], "stats": { "atk": 15, "bugBonus": 2.0 }, "desc": "ATK+15 Bug类双倍" }
+  ],
+  "armors": [
+    { "id": "leather_armor", "name": "皮甲", "price": 12, "floors": [1, 3], "stats": { "def": 2 }, "desc": "DEF+2" },
+    { "id": "chainmail", "name": "锁子甲", "price": 40, "floors": [5, 8], "stats": { "def": 5 }, "desc": "DEF+5" },
+    { "id": "plate_armor", "name": "板甲", "price": 90, "floors": [9, 14], "stats": { "def": 8 }, "desc": "DEF+8" }
+  ],
+  "accessories": [
+    { "id": "regen_ring", "name": "回血戒指", "price": 30, "floors": [4, 99], "stats": { "regenPerRooms": 3, "regenValue": 10 }, "desc": "每3房间回10HP" },
+    { "id": "greed_hand", "name": "贪婪之手", "price": 45, "floors": [8, 99], "stats": { "goldBonus": 0.5, "def": -3 }, "desc": "金币+50% DEF-3" }
+  ]
+}

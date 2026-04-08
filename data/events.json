@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ancient_mirror",
+    "name": "古老的镜子",
+    "desc": "走廊尽头有一面落满灰尘的镜子，隐约能看到里面有东西在动",
+    "choices": [
+      { "cmd": "look", "label": "查看镜子", "outcome": { "type": "random", "good": { "buff": { "stat": "atk", "multiplier": 2, "turns": 3 }, "msg": "镜中映出你的强化形态！ATK翻倍3回合！" }, "bad": { "debuff": { "stat": "def", "value": 0, "turns": 3 }, "msg": "镜中伸出一只手！DEF归零3回合！" }, "chance": 0.5 } },
+      { "cmd": "ignore", "label": "忽略", "outcome": { "type": "safe", "msg": "你谨慎地走开了。" } }
+    ]
+  },
+  {
+    "id": "wounded_adventurer",
+    "name": "受伤的冒险者",
+    "desc": "一个冒险者倒在墙边，气息微弱：'求你...给我一瓶药水...'",
+    "choices": [
+      { "cmd": "help", "label": "给予药水", "outcome": { "type": "give_potion", "reward": "info", "karmaChange": 1, "msg": "感激不尽...Boss的弱点是{hint}..." } },
+      { "cmd": "ignore", "label": "忽略", "outcome": { "type": "karma", "karmaChange": -1, "msg": "你从他身边走过，背后传来微弱的叹息..." } }
+    ]
+  },
+  {
+    "id": "rune_portal",
+    "name": "发光的符文阵",
+    "desc": "地面上刻着一个传送法阵，似乎还有残余能量",
+    "choices": [
+      { "cmd": "enter", "label": "进入法阵", "outcome": { "type": "skip_floors", "value": 2, "msg": "一阵眩晕后，你发现自己到了更深处..." } },
+      { "cmd": "pass", "label": "绕过去", "outcome": { "type": "safe", "msg": "你绕开了法阵继续前进。" } }
+    ]
+  },
+  {
+    "id": "mystery_merchant",
+    "name": "神秘商人",
+    "desc": "一个戴兜帽的身影从阴影中走出：'想要力量吗？有代价的...'",
+    "choices": [
+      { "cmd": "deal", "label": "交易", "outcome": { "type": "trade", "gain": { "atk": 5 }, "cost": { "maxHp": -20 }, "msg": "黑暗的力量涌入体内！ATK+5，但最大HP-20" } },
+      { "cmd": "refuse", "label": "拒绝", "outcome": { "type": "safe", "msg": "'也罢...' 身影消失在阴影中。" } }
+    ]
+  },
+  {
+    "id": "gambling_skull",
+    "name": "赌博骷髅",
+    "desc": "一个骷髅坐在牌桌前，骨指敲着桌面，示意你坐下",
+    "choices": [
+      { "cmd": "gamble", "label": "赌一把", "outcome": { "type": "gamble", "chance": 0.5, "winMsg": "骷髅嘎吱笑了，把金币推给你！🪙翻倍！", "loseMsg": "骷髅嘎嘎大笑，金币消失了..." } },
+      { "cmd": "leave", "label": "走开", "outcome": { "type": "safe", "msg": "骷髅失望地垂下了头。" } }
+    ]
+  },
+  {
+    "id": "ghost_coder",
+    "name": "幽灵程序员",
+    "desc": "一个半透明的身影在石壁前写代码，注意到了你...",
+    "choices": [
+      { "cmd": "answer", "label": "回答问题", "outcome": { "type": "quiz", "msg": "答对了！" } },
+      { "cmd": "leave", "label": "离开", "outcome": { "type": "safe", "msg": "幽灵叹了口气，继续写他的代码..." } }
+    ]
+  },
+  {
+    "id": "wall_poem",
+    "name": "墙上的诗句",
+    "desc": "墙壁上用古老的文字刻着什么...",
+    "choices": [
+      { "cmd": "read", "label": "阅读", "outcome": { "type": "random_buff", "buffs": [{ "stat": "atk", "value": 2, "turns": 5 }, { "stat": "spd", "value": 3, "turns": 5 }, { "type": "heal_mp", "value": 10 }], "poems": ["大道至简，代码亦然", "千里之行始于足下", "不积跬步无以至千里", "知己知彼百战不殆", "天行健君子以自强不息"], "msg": "你领悟了什么..." } },
+      { "cmd": "ignore", "label": "继续走", "outcome": { "type": "safe", "msg": "你匆匆走过。" } }
+    ]
+  }
+]

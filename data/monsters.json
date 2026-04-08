@@ -1,0 +1,136 @@
+{
+  "normal": [
+    {
+      "id": "syntax_roach",
+      "name": "语法蟑螂",
+      "floors": [1, 3],
+      "hp": 12, "atk": 4, "def": 1, "spd": 3,
+      "special": null,
+      "goldDrop": [3, 5],
+      "xp": 8
+    },
+    {
+      "id": "null_ghost",
+      "name": "空指针幽灵",
+      "floors": [1, 4],
+      "hp": 18, "atk": 7, "def": 0, "spd": 6,
+      "special": { "type": "phys_miss", "chance": 0.3, "desc": "物理攻击30%概率miss" },
+      "goldDrop": [5, 8],
+      "xp": 12
+    },
+    {
+      "id": "loop_snake",
+      "name": "死循环蛇",
+      "floors": [2, 5],
+      "hp": 25, "atk": 6, "def": 2, "spd": 4,
+      "special": { "type": "regen", "value": 5, "desc": "每回合回血5" },
+      "goldDrop": [6, 10],
+      "xp": 15
+    },
+    {
+      "id": "leak_slime",
+      "name": "内存泄漏史莱姆",
+      "floors": [4, 7],
+      "hp": 20, "atk": 5, "def": 3, "spd": 2,
+      "special": { "type": "grow_hp", "value": 10, "desc": "每回合MaxHP+10" },
+      "goldDrop": [8, 12],
+      "xp": 18
+    },
+    {
+      "id": "wild_bug",
+      "name": "野生Bug",
+      "floors": [3, 8],
+      "hp": 15, "atk": 8, "def": 1, "spd": 5,
+      "special": { "type": "split", "chance": 0.25, "desc": "25%概率复制自身" },
+      "goldDrop": [5, 15],
+      "xp": 16
+    },
+    {
+      "id": "segfault_knight",
+      "name": "段错误骑士",
+      "floors": [6, 10],
+      "hp": 35, "atk": 12, "def": 6, "spd": 4,
+      "special": { "type": "crit", "chance": 0.2, "multiplier": 2, "desc": "20%暴击伤害翻倍" },
+      "goldDrop": [10, 18],
+      "xp": 25
+    },
+    {
+      "id": "race_twins",
+      "name": "竞态幽灵双子",
+      "floors": [8, 12],
+      "hp": 40, "atk": 8, "def": 3, "spd": 7,
+      "special": { "type": "twin", "attacks": 2, "desc": "两次攻击共享血量" },
+      "goldDrop": [15, 25],
+      "xp": 30
+    },
+    {
+      "id": "recursion_wizard",
+      "name": "递归巫师",
+      "floors": [10, 15],
+      "hp": 45, "atk": 10, "def": 4, "spd": 5,
+      "special": { "type": "berserk", "desc": "血量越低攻击越高" },
+      "goldDrop": [20, 30],
+      "xp": 35
+    },
+    {
+      "id": "stack_giant",
+      "name": "栈溢出巨人",
+      "floors": [12, 18],
+      "hp": 60, "atk": 15, "def": 8, "spd": 2,
+      "special": null,
+      "goldDrop": [25, 40],
+      "xp": 40
+    },
+    {
+      "id": "concurrency_demon",
+      "name": "并发恶魔",
+      "floors": [16, 20],
+      "hp": 50, "atk": 18, "def": 5, "spd": 8,
+      "special": { "type": "summon", "interval": 3, "summonHp": 15, "desc": "每3回合召唤分身" },
+      "goldDrop": [30, 50],
+      "xp": 50
+    }
+  ],
+  "bosses": [
+    {
+      "id": "centipede_king",
+      "name": "矿洞蜈蚣王",
+      "floor": 5,
+      "hp": 80, "atk": 10, "def": 5, "spd": 4,
+      "special": { "type": "parts", "parts": ["头", "腹", "尾"], "wrongHitReflect": 0.5, "desc": "3个弱点部位需分别击破" },
+      "goldDrop": [40, 60],
+      "xp": 60,
+      "drop": { "id": "rune_fragment", "name": "符文碎片", "type": "accessory", "stats": { "atk": 2, "def": 2 }, "description": "ATK+2 DEF+2" }
+    },
+    {
+      "id": "necromancer",
+      "name": "亡灵法师",
+      "floor": 10,
+      "hp": 100, "atk": 14, "def": 6, "spd": 5,
+      "special": { "type": "summon_loop", "interval": 2, "summonHp": 20, "summonAtk": 8, "maxSummons": 3, "desc": "每2回合召唤骷髅兵" },
+      "goldDrop": [60, 100],
+      "xp": 100,
+      "drop": { "id": "shadow_staff", "name": "暗影法杖", "type": "weapon", "stats": { "atk": 8, "mp": 20, "spellBonus": 0.25 }, "description": "ATK+8 MP+20 法术+25%" }
+    },
+    {
+      "id": "ice_colossus",
+      "name": "寒冰巨像",
+      "floor": 15,
+      "hp": 130, "atk": 18, "def": 12, "spd": 3,
+      "special": { "type": "ice_armor", "fireBreakDuration": 2, "desc": "高防御需火焰破防" },
+      "goldDrop": [100, 140],
+      "xp": 150,
+      "drop": { "id": "ice_armor", "name": "冰晶护甲", "type": "armor", "stats": { "def": 10, "iceResist": 0.5 }, "description": "DEF+10 冰伤减半" }
+    },
+    {
+      "id": "prod_guardian",
+      "name": "生产环境守护者",
+      "floor": 20,
+      "hp": 160, "atk": 22, "def": 8, "spd": 6,
+      "special": { "type": "skill_seal", "duration": 2, "desc": "每回合随机封印一个技能" },
+      "goldDrop": [160, 240],
+      "xp": 250,
+      "drop": null
+    }
+  ]
+}
