@@ -44,7 +44,7 @@ While Claude is thinking, the spinner shows dungeon atmosphere:
 
 ```bash
 # 1. Clone the project
-git clone https://github.com/YOUR_USERNAME/claude-code-game-CodeDungeon.git
+git clone https://github.com/guoy0701/claude-code-game-CodeDungeon.git
 cd claude-code-game-CodeDungeon
 
 # 2. Install into Claude Code (auto-configures hooks, statusLine, spinner)
@@ -217,7 +217,7 @@ Claude 思考时 spinner 显示：
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/YOUR_USERNAME/claude-code-game-CodeDungeon.git
+git clone https://github.com/guoy0701/claude-code-game-CodeDungeon.git
 cd claude-code-game-CodeDungeon
 
 # 2. 安装到 Claude Code（自动配置 hooks、statusLine、spinner）
